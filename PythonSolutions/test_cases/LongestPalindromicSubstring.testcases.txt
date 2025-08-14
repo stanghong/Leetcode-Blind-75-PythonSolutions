@@ -1,0 +1,66 @@
+# Longest Palindromic Substring Test Cases
+# Format: INPUT: [s], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: ["babad"]
+OUTPUT: "bab"
+
+# Test Case 2: Even length palindrome
+INPUT: ["cbbd"]
+OUTPUT: "bb"
+
+# Test Case 3: Single character
+INPUT: ["a"]
+OUTPUT: "a"
+
+# Test Case 4: Two characters
+INPUT: ["ab"]
+OUTPUT: "a"
+
+# Test Case 5: All same character
+INPUT: ["aaa"]
+OUTPUT: "aaa"
+
+# Test Case 6: Long palindrome
+INPUT: ["racecar"]
+OUTPUT: "racecar"
+
+# Test Case 7: Multiple palindromes
+INPUT: ["babad"]
+OUTPUT: "bab"
+
+# Test Case 8: Empty string
+INPUT: [""]
+OUTPUT: ""
+
+# Test Case 9: Numbers and letters
+INPUT: ["12321"]
+OUTPUT: "12321"
+
+# Test Case 10: Special characters
+INPUT: ["!@#@!"]
+OUTPUT: "!@#@!"
+
+# Test Case 11: Mixed case
+INPUT: ["RaceCar"]
+OUTPUT: "RaceCar"
+
+# Test Case 12: With spaces
+INPUT: ["race car"]
+OUTPUT: "race car"
+
+# Test Case 13: Long string
+INPUT: ["abcdefghijklmnopqrstuvwxyz"]
+OUTPUT: "a"
+
+# Test Case 14: Alternating characters
+INPUT: ["ababababab"]
+OUTPUT: "ababababa"
+
+# Test Case 15: Palindrome at end
+INPUT: ["abcdefedcba"]
+OUTPUT: "abcdefedcba"
+
+# Test Case 16: Palindrome at beginning
+INPUT: ["racecarxyz"]
+OUTPUT: "racecar"

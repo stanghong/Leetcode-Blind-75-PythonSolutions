@@ -1,0 +1,66 @@
+# Lowest Common Ancestor of Binary Tree Test Cases
+# Format: INPUT: [root, p, q], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 5, 1]
+OUTPUT: 3
+
+# Test Case 2: LCA is one of the nodes
+INPUT: [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 5, 4]
+OUTPUT: 5
+
+# Test Case 3: LCA is root
+INPUT: [[3, 5, 1, 6, 2, 0, 8, null, null, 7, 4], 6, 8]
+OUTPUT: 3
+
+# Test Case 4: Single node tree
+INPUT: [[1], 1, 1]
+OUTPUT: 1
+
+# Test Case 5: Two nodes - p is root
+INPUT: [[2, 1], 2, 1]
+OUTPUT: 2
+
+# Test Case 6: Two nodes - q is root
+INPUT: [[2, 1], 1, 2]
+OUTPUT: 2
+
+# Test Case 7: Three nodes
+INPUT: [[3, 1, 5], 1, 5]
+OUTPUT: 3
+
+# Test Case 8: Large tree
+INPUT: [[50, 25, 75, 12, 37, 62, 87, 6, 18, 31, 43, 56, 68, 81, 93], 6, 18]
+OUTPUT: 12
+
+# Test Case 9: LCA in left subtree
+INPUT: [[50, 25, 75, 12, 37, 62, 87, 6, 18, 31, 43, 56, 68, 81, 93], 6, 43]
+OUTPUT: 25
+
+# Test Case 10: LCA in right subtree
+INPUT: [[50, 25, 75, 12, 37, 62, 87, 6, 18, 31, 43, 56, 68, 81, 93], 56, 93]
+OUTPUT: 75
+
+# Test Case 11: Edge case - same node
+INPUT: [[6, 2, 8, 0, 4, 7, 9], 2, 2]
+OUTPUT: 2
+
+# Test Case 12: Edge case - p and q are leaves
+INPUT: [[6, 2, 8, 0, 4, 7, 9], 0, 9]
+OUTPUT: 6
+
+# Test Case 13: Complex case - deep LCA
+INPUT: [[100, 50, 150, 25, 75, 125, 175, 12, 37, 62, 87, 112, 137, 162, 187], 12, 37]
+OUTPUT: 25
+
+# Test Case 14: Edge case - p and q are siblings
+INPUT: [[6, 2, 8, 0, 4, 7, 9], 0, 4]
+OUTPUT: 2
+
+# Test Case 15: Edge case - p and q are cousins
+INPUT: [[6, 2, 8, 0, 4, 7, 9], 0, 7]
+OUTPUT: 6
+
+# Test Case 16: Very deep tree
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31], 16, 31]
+OUTPUT: 1

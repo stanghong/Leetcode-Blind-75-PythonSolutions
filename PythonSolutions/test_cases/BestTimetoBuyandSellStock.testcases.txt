@@ -1,0 +1,30 @@
+# Best Time to Buy and Sell Stock Test Cases
+# Format: INPUT: prices, OUTPUT: expected_result
+
+# Test Case 1: Basic case - increasing prices
+INPUT: [[7, 1, 5, 3, 6, 4]]
+OUTPUT: 5
+
+# Test Case 2: Decreasing prices - no profit
+INPUT: [[7, 6, 4, 3, 1]]
+OUTPUT: 0
+
+# Test Case 3: Single price - no profit
+INPUT: [[1]]
+OUTPUT: 0
+
+# Test Case 4: Two prices - profit
+INPUT: [[1, 2]]
+OUTPUT: 1
+
+# Test Case 5: Two prices - no profit
+INPUT: [[2, 1]]
+OUTPUT: 0
+
+# Test Case 6: Multiple peaks
+INPUT: [[3, 2, 6, 5, 0, 3]]
+OUTPUT: 4
+
+# Test Case 7: All same prices
+INPUT: [[5, 5, 5, 5, 5]]
+OUTPUT: 0

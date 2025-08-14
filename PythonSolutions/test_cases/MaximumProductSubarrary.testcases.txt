@@ -1,0 +1,66 @@
+# Maximum Product Subarray Test Cases
+# Format: INPUT: [nums], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [[2, 3, -2, 4]]
+OUTPUT: 6
+
+# Test Case 2: All positive numbers
+INPUT: [[1, 2, 3, 4, 5]]
+OUTPUT: 120
+
+# Test Case 3: All negative numbers
+INPUT: [[-2, -3, -4, -5]]
+OUTPUT: 120
+
+# Test Case 4: Single element
+INPUT: [[5]]
+OUTPUT: 5
+
+# Test Case 5: Two elements - positive
+INPUT: [[2, 3]]
+OUTPUT: 6
+
+# Test Case 6: Two elements - negative
+INPUT: [[-2, -3]]
+OUTPUT: 6
+
+# Test Case 7: Two elements - mixed
+INPUT: [[-2, 3]]
+OUTPUT: 3
+
+# Test Case 8: With zeros
+INPUT: [[2, 3, 0, 4, 5]]
+OUTPUT: 6
+
+# Test Case 9: Alternating positive/negative
+INPUT: [[1, -1, 1, -1, 1]]
+OUTPUT: 1
+
+# Test Case 10: Large numbers
+INPUT: [[1000, -1000, 1000]]
+OUTPUT: 1000000000
+
+# Test Case 11: Complex case
+INPUT: [[-2, 0, -1]]
+OUTPUT: 0
+
+# Test Case 12: Long array
+INPUT: [[1, -2, 3, -4, 5, -6, 7, -8, 9, -10]]
+OUTPUT: 90720
+
+# Test Case 13: Edge case - all zeros
+INPUT: [[0, 0, 0, 0]]
+OUTPUT: 0
+
+# Test Case 14: Edge case - single negative
+INPUT: [[-5]]
+OUTPUT: -5
+
+# Test Case 15: Edge case - mixed with zeros
+INPUT: [[-2, 0, -1, 0, -3]]
+OUTPUT: 0
+
+# Test Case 16: Complex negative pattern
+INPUT: [[-1, -2, -3, -4, -5, -6, -7, -8, -9, -10]]
+OUTPUT: 3628800

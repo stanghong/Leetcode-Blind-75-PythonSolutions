@@ -1,0 +1,50 @@
+# Valid Anagram Test Cases
+# Format: INPUT: [s, t], OUTPUT: expected_result
+
+# Test Case 1: Basic valid case
+INPUT: ["anagram", "nagaram"]
+OUTPUT: True
+
+# Test Case 2: Basic invalid case
+INPUT: ["rat", "car"]
+OUTPUT: False
+
+# Test Case 3: Same string
+INPUT: ["hello", "hello"]
+OUTPUT: True
+
+# Test Case 4: Different lengths
+INPUT: ["abc", "abcd"]
+OUTPUT: False
+
+# Test Case 5: Empty strings
+INPUT: ["", ""]
+OUTPUT: True
+
+# Test Case 6: Single character
+INPUT: ["a", "a"]
+OUTPUT: True
+
+# Test Case 7: Single character different
+INPUT: ["a", "b"]
+OUTPUT: False
+
+# Test Case 8: Repeated characters
+INPUT: ["aab", "aba"]
+OUTPUT: True
+
+# Test Case 9: Numbers as strings
+INPUT: ["123", "321"]
+OUTPUT: True
+
+# Test Case 10: Special characters
+INPUT: ["!@#", "#@!"]
+OUTPUT: True
+
+# Test Case 11: Case sensitive (should be False if case matters)
+INPUT: ["Hello", "hello"]
+OUTPUT: False
+
+# Test Case 12: Long strings
+INPUT: ["abcdefghijklmnopqrstuvwxyz", "zyxwvutsrqponmlkjihgfedcba"]
+OUTPUT: True

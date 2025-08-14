@@ -1,0 +1,66 @@
+# Longest Repeating Character Replacement Test Cases
+# Format: INPUT: [s, k], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: ["ABAB", 1]
+OUTPUT: 3
+
+# Test Case 2: No replacements needed
+INPUT: ["AAAA", 0]
+OUTPUT: 4
+
+# Test Case 3: All replacements allowed
+INPUT: ["ABCD", 4]
+OUTPUT: 4
+
+# Test Case 4: Single character
+INPUT: ["A", 1]
+OUTPUT: 1
+
+# Test Case 5: Two characters
+INPUT: ["AB", 1]
+OUTPUT: 2
+
+# Test Case 6: Long string
+INPUT: ["AABABBA", 1]
+OUTPUT: 4
+
+# Test Case 7: All same characters
+INPUT: ["AAAAA", 2]
+OUTPUT: 5
+
+# Test Case 8: Alternating characters
+INPUT: ["ABABABAB", 1]
+OUTPUT: 3
+
+# Test Case 9: Large k value
+INPUT: ["ABCDEF", 10]
+OUTPUT: 6
+
+# Test Case 10: Zero k value
+INPUT: ["AABBBCC", 0]
+OUTPUT: 3
+
+# Test Case 11: Complex case
+INPUT: ["AABABBA", 2]
+OUTPUT: 5
+
+# Test Case 12: Edge case - empty string
+INPUT: ["", 1]
+OUTPUT: 0
+
+# Test Case 13: Edge case - single character with k=0
+INPUT: ["A", 0]
+OUTPUT: 1
+
+# Test Case 14: Long string with small k
+INPUT: ["ABCDEFGHIJKLMNOPQRSTUVWXYZ", 1]
+OUTPUT: 2
+
+# Test Case 15: Mixed case
+INPUT: ["aAbBcC", 2]
+OUTPUT: 4
+
+# Test Case 16: Numbers and letters
+INPUT: ["A1B2C3", 3]
+OUTPUT: 6

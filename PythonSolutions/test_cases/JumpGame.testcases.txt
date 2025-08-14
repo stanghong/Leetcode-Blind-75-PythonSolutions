@@ -1,0 +1,58 @@
+# Jump Game Test Cases
+# Format: INPUT: [nums], OUTPUT: expected_result
+
+# Test Case 1: Basic case - can reach end
+INPUT: [[2, 3, 1, 1, 4]]
+OUTPUT: True
+
+# Test Case 2: Cannot reach end
+INPUT: [[3, 2, 1, 0, 4]]
+OUTPUT: False
+
+# Test Case 3: Single element
+INPUT: [[0]]
+OUTPUT: True
+
+# Test Case 4: Two elements - can reach
+INPUT: [[1, 0]]
+OUTPUT: True
+
+# Test Case 5: Two elements - cannot reach
+INPUT: [[0, 1]]
+OUTPUT: False
+
+# Test Case 6: All zeros
+INPUT: [[0, 0, 0]]
+OUTPUT: False
+
+# Test Case 7: Large jumps
+INPUT: [[5, 0, 0, 0, 0]]
+OUTPUT: True
+
+# Test Case 8: Minimum jumps needed
+INPUT: [[1, 1, 1, 1]]
+OUTPUT: True
+
+# Test Case 9: Alternating jumps
+INPUT: [[2, 0, 2, 0, 2]]
+OUTPUT: True
+
+# Test Case 10: Long array
+INPUT: [[2, 0, 0, 0, 0, 0, 0, 0, 0, 0]]
+OUTPUT: True
+
+# Test Case 11: Edge case - last element is zero
+INPUT: [[1, 1, 1, 0]]
+OUTPUT: True
+
+# Test Case 12: Complex case
+INPUT: [[2, 3, 1, 1, 4, 0, 0, 0, 0]]
+OUTPUT: True
+
+# Test Case 13: Large numbers
+INPUT: [[1000, 0, 0, 0, 0]]
+OUTPUT: True
+
+# Test Case 14: Small jumps
+INPUT: [[1, 1, 1, 1, 1]]
+OUTPUT: True

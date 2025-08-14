@@ -1,0 +1,50 @@
+# Climbing Stairs Test Cases
+# Format: INPUT: [n], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [2]
+OUTPUT: 2
+
+# Test Case 2: Single step
+INPUT: [1]
+OUTPUT: 1
+
+# Test Case 3: Three steps
+INPUT: [3]
+OUTPUT: 3
+
+# Test Case 4: Four steps
+INPUT: [4]
+OUTPUT: 5
+
+# Test Case 5: Five steps
+INPUT: [5]
+OUTPUT: 8
+
+# Test Case 6: Six steps
+INPUT: [6]
+OUTPUT: 13
+
+# Test Case 7: Seven steps
+INPUT: [7]
+OUTPUT: 21
+
+# Test Case 8: Eight steps
+INPUT: [8]
+OUTPUT: 34
+
+# Test Case 9: Nine steps
+INPUT: [9]
+OUTPUT: 55
+
+# Test Case 10: Ten steps
+INPUT: [10]
+OUTPUT: 89
+
+# Test Case 11: Zero steps
+INPUT: [0]
+OUTPUT: 1
+
+# Test Case 12: Large number
+INPUT: [20]
+OUTPUT: 10946

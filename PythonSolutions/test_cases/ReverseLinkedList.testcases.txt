@@ -1,0 +1,50 @@
+# Reverse Linked List Test Cases
+# Format: INPUT: [head], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [[1, 2, 3, 4, 5]]
+OUTPUT: [5, 4, 3, 2, 1]
+
+# Test Case 2: Two nodes
+INPUT: [[1, 2]]
+OUTPUT: [2, 1]
+
+# Test Case 3: Single node
+INPUT: [[1]]
+OUTPUT: [1]
+
+# Test Case 4: Empty list
+INPUT: [[]]
+OUTPUT: []
+
+# Test Case 5: Three nodes
+INPUT: [[1, 2, 3]]
+OUTPUT: [3, 2, 1]
+
+# Test Case 6: Long list
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]
+OUTPUT: [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+
+# Test Case 7: All same values
+INPUT: [[5, 5, 5, 5]]
+OUTPUT: [5, 5, 5, 5]
+
+# Test Case 8: Alternating values
+INPUT: [[1, 0, 1, 0, 1]]
+OUTPUT: [1, 0, 1, 0, 1]
+
+# Test Case 9: Large numbers
+INPUT: [[1000, 2000, 3000]]
+OUTPUT: [3000, 2000, 1000]
+
+# Test Case 10: Negative numbers
+INPUT: [[-1, -2, -3]]
+OUTPUT: [-3, -2, -1]
+
+# Test Case 11: Mixed numbers
+INPUT: [[-1, 0, 1, -2, 2]]
+OUTPUT: [2, -2, 1, 0, -1]
+
+# Test Case 12: Single negative
+INPUT: [[-5]]
+OUTPUT: [-5]

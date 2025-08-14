@@ -1,0 +1,50 @@
+# Product of Array Except Self Test Cases
+# Format: INPUT: [nums], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [[1, 2, 3, 4]]
+OUTPUT: [24, 12, 8, 6]
+
+# Test Case 2: With zeros
+INPUT: [[-1, 1, 0, -3, 3]]
+OUTPUT: [0, 0, 9, 0, 0]
+
+# Test Case 3: All same numbers
+INPUT: [[2, 2, 2, 2]]
+OUTPUT: [8, 8, 8, 8]
+
+# Test Case 4: Single element
+INPUT: [[5]]
+OUTPUT: [1]
+
+# Test Case 5: Two elements
+INPUT: [[1, 2]]
+OUTPUT: [2, 1]
+
+# Test Case 6: Three elements
+INPUT: [[1, 2, 3]]
+OUTPUT: [6, 3, 2]
+
+# Test Case 7: Negative numbers
+INPUT: [[-1, -2, -3]]
+OUTPUT: [6, 3, 2]
+
+# Test Case 8: Mixed positive/negative
+INPUT: [[1, -1, 1, -1]]
+OUTPUT: [1, -1, 1, -1]
+
+# Test Case 9: Large numbers
+INPUT: [[1000, 1000, 1000]]
+OUTPUT: [1000000, 1000000, 1000000]
+
+# Test Case 10: Long array
+INPUT: [[1, 2, 3, 4, 5]]
+OUTPUT: [120, 60, 40, 30, 24]
+
+# Test Case 11: All ones
+INPUT: [[1, 1, 1, 1]]
+OUTPUT: [1, 1, 1, 1]
+
+# Test Case 12: With negative zeros
+INPUT: [[1, 0, -1, 2]]
+OUTPUT: [0, -2, 0, 0]

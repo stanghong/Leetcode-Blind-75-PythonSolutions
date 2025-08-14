@@ -1,0 +1,50 @@
+# Group Anagrams Test Cases
+# Format: INPUT: [strs], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [["eat", "tea", "tan", "ate", "nat", "bat"]]
+OUTPUT: [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]
+
+# Test Case 2: Empty array
+INPUT: [[]]
+OUTPUT: []
+
+# Test Case 3: Single string
+INPUT: [["hello"]]
+OUTPUT: [["hello"]]
+
+# Test Case 4: No anagrams
+INPUT: [["abc", "def", "ghi"]]
+OUTPUT: [["abc"], ["def"], ["ghi"]]
+
+# Test Case 5: All anagrams
+INPUT: [["abc", "bca", "cab"]]
+OUTPUT: [["abc", "bca", "cab"]]
+
+# Test Case 6: Empty strings
+INPUT: [["", "", "a"]]
+OUTPUT: [["", ""], ["a"]]
+
+# Test Case 7: Single characters
+INPUT: [["a", "b", "c", "a"]]
+OUTPUT: [["a", "a"], ["b"], ["c"]]
+
+# Test Case 8: Numbers as strings
+INPUT: [["123", "321", "456"]]
+OUTPUT: [["123", "321"], ["456"]]
+
+# Test Case 9: Mixed lengths
+INPUT: [["a", "ab", "ba", "abc", "cba"]]
+OUTPUT: [["a"], ["ab", "ba"], ["abc", "cba"]]
+
+# Test Case 10: Special characters
+INPUT: [["!@#", "#@!", "abc"]]
+OUTPUT: [["!@#", "#@!"], ["abc"]]
+
+# Test Case 11: Long strings
+INPUT: [["listen", "silent", "enlist", "tinsel"]]
+OUTPUT: [["listen", "silent", "enlist", "tinsel"]]
+
+# Test Case 12: Case sensitive
+INPUT: [["Hello", "hello", "World"]]
+OUTPUT: [["Hello"], ["hello"], ["World"]]

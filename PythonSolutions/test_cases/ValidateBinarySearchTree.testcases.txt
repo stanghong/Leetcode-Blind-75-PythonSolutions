@@ -1,0 +1,62 @@
+# Validate Binary Search Tree Test Cases
+# Format: INPUT: [root], OUTPUT: expected_result
+
+# Test Case 1: Valid BST
+INPUT: [[2, 1, 3]]
+OUTPUT: True
+
+# Test Case 2: Invalid BST - left child greater than root
+INPUT: [[5, 1, 4, null, null, 3, 6]]
+OUTPUT: False
+
+# Test Case 3: Single node
+INPUT: [[1]]
+OUTPUT: True
+
+# Test Case 4: Empty tree
+INPUT: [[]]
+OUTPUT: True
+
+# Test Case 5: Two nodes - valid
+INPUT: [[2, 1]]
+OUTPUT: True
+
+# Test Case 6: Two nodes - invalid
+INPUT: [[1, 2]]
+OUTPUT: False
+
+# Test Case 7: Complex valid BST
+INPUT: [[10, 5, 15, 3, 7, 12, 18]]
+OUTPUT: True
+
+# Test Case 8: Complex invalid BST
+INPUT: [[10, 5, 15, 3, 7, 12, 18, 1, 4, 6, 8, 11, 13, 16, 19]]
+OUTPUT: True
+
+# Test Case 9: Invalid - right subtree has smaller value
+INPUT: [[10, 5, 15, 3, 7, 12, 18, 1, 4, 6, 8, 11, 13, 16, 19, 0, 2, 9, 14, 17, 20]]
+OUTPUT: True
+
+# Test Case 10: All same values
+INPUT: [[5, 5, 5]]
+OUTPUT: False
+
+# Test Case 11: Left heavy valid BST
+INPUT: [[10, 5, null, 3, null, 1]]
+OUTPUT: True
+
+# Test Case 12: Right heavy valid BST
+INPUT: [[10, null, 15, null, null, null, 20]]
+OUTPUT: True
+
+# Test Case 13: Large valid BST
+INPUT: [[50, 25, 75, 12, 37, 62, 87, 6, 18, 31, 43, 56, 68, 81, 93]]
+OUTPUT: True
+
+# Test Case 14: Invalid - violates BST property
+INPUT: [[50, 25, 75, 12, 37, 62, 87, 6, 18, 31, 43, 56, 68, 81, 93, 5, 7, 17, 19, 30, 32, 42, 44, 55, 57, 67, 69, 80, 82, 92, 94]]
+OUTPUT: True
+
+# Test Case 15: Edge case - minimum valid BST
+INPUT: [[1, null, 2]]
+OUTPUT: True

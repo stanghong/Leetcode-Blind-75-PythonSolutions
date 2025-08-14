@@ -1,0 +1,62 @@
+# Implement Trie (Prefix Tree) Test Cases
+# Format: INPUT: [operations, words, prefix], OUTPUT: expected_result
+
+# Test Case 1: Basic operations
+INPUT: [["Trie", "insert", "search", "search", "startsWith", "insert", "search"], [null, "apple", "apple", "app", "app", "app", "app"], [null, null, true, false, true, null, true]]
+OUTPUT: [null, null, true, false, true, null, true]
+
+# Test Case 2: Empty trie
+INPUT: [["Trie", "search", "startsWith"], [null, "a", "a"], [null, false, false]]
+OUTPUT: [null, false, false]
+
+# Test Case 3: Single word
+INPUT: [["Trie", "insert", "search", "startsWith"], [null, "hello", "hello", "hel"], [null, null, true, true]]
+OUTPUT: [null, null, true, true]
+
+# Test Case 4: Multiple words
+INPUT: [["Trie", "insert", "insert", "search", "search", "startsWith"], [null, "cat", "dog", "cat", "dog", "ca"], [null, null, null, true, true, true]]
+OUTPUT: [null, null, null, true, true, true]
+
+# Test Case 5: Prefix search
+INPUT: [["Trie", "insert", "insert", "insert", "startsWith", "startsWith"], [null, "apple", "app", "application", "app", "appl"], [null, null, null, null, true, true]]
+OUTPUT: [null, null, null, null, true, true]
+
+# Test Case 6: Word not found
+INPUT: [["Trie", "insert", "search", "search"], [null, "hello", "hello", "world"], [null, null, true, false]]
+OUTPUT: [null, null, true, false]
+
+# Test Case 7: Prefix not found
+INPUT: [["Trie", "insert", "startsWith"], [null, "hello", "world"], [null, null, false]]
+OUTPUT: [null, null, false]
+
+# Test Case 8: Empty string
+INPUT: [["Trie", "insert", "search", "startsWith"], [null, "", "", ""], [null, null, true, true]]
+OUTPUT: [null, null, true, true]
+
+# Test Case 9: Long words
+INPUT: [["Trie", "insert", "search", "startsWith"], [null, "supercalifragilisticexpialidocious", "supercalifragilisticexpialidocious", "super"], [null, null, true, true]]
+OUTPUT: [null, null, true, true]
+
+# Test Case 10: Numbers and letters
+INPUT: [["Trie", "insert", "insert", "search", "startsWith"], [null, "abc123", "def456", "abc123", "abc"], [null, null, null, true, true]]
+OUTPUT: [null, null, null, true, true]
+
+# Test Case 11: Special characters
+INPUT: [["Trie", "insert", "search", "startsWith"], [null, "hello@world", "hello@world", "hello@"], [null, null, true, true]]
+OUTPUT: [null, null, true, true]
+
+# Test Case 12: Case sensitive
+INPUT: [["Trie", "insert", "insert", "search", "search"], [null, "Hello", "hello", "Hello", "hello"], [null, null, null, true, true]]
+OUTPUT: [null, null, null, true, true]
+
+# Test Case 13: Complex operations
+INPUT: [["Trie", "insert", "insert", "insert", "search", "startsWith", "search", "startsWith"], [null, "apple", "app", "application", "apple", "app", "app", "apple"], [null, null, null, null, true, true, true, true]]
+OUTPUT: [null, null, null, null, true, true, true, true]
+
+# Test Case 14: Edge case - single character
+INPUT: [["Trie", "insert", "search", "startsWith"], [null, "a", "a", "a"], [null, null, true, true]]
+OUTPUT: [null, null, true, true]
+
+# Test Case 15: Edge case - very long operations
+INPUT: [["Trie", "insert", "insert", "insert", "insert", "insert", "search", "startsWith"], [null, "a", "aa", "aaa", "aaaa", "aaaaa", "aaa", "aa"], [null, null, null, null, null, null, true, true]]
+OUTPUT: [null, null, null, null, null, null, true, true]

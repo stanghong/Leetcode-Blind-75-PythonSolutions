@@ -1,0 +1,74 @@
+# Linked List Cycle Test Cases
+# Format: INPUT: [head], OUTPUT: expected_result
+
+# Test Case 1: Basic case - has cycle
+INPUT: [[3, 2, 0, -4]]
+OUTPUT: True
+
+# Test Case 2: No cycle
+INPUT: [[1, 2, 3, 4, 5]]
+OUTPUT: False
+
+# Test Case 3: Single node - no cycle
+INPUT: [[1]]
+OUTPUT: False
+
+# Test Case 4: Two nodes - no cycle
+INPUT: [[1, 2]]
+OUTPUT: False
+
+# Test Case 5: Two nodes - cycle
+INPUT: [[1, 2, 1]]
+OUTPUT: True
+
+# Test Case 6: Three nodes - no cycle
+INPUT: [[1, 2, 3]]
+OUTPUT: False
+
+# Test Case 7: Three nodes - cycle
+INPUT: [[1, 2, 3, 1]]
+OUTPUT: True
+
+# Test Case 8: Long list - no cycle
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]
+OUTPUT: False
+
+# Test Case 9: Long list - cycle
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1]]
+OUTPUT: True
+
+# Test Case 10: Self cycle
+INPUT: [[1, 1]]
+OUTPUT: True
+
+# Test Case 11: Edge case - empty list
+INPUT: [[]]
+OUTPUT: False
+
+# Test Case 12: Edge case - single node cycle
+INPUT: [[1, 1]]
+OUTPUT: True
+
+# Test Case 13: Complex cycle pattern
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 5]]
+OUTPUT: True
+
+# Test Case 14: Large numbers
+INPUT: [[1000, 2000, 3000, 4000, 5000]]
+OUTPUT: False
+
+# Test Case 15: Negative numbers
+INPUT: [[-1, -2, -3, -4, -5]]
+OUTPUT: False
+
+# Test Case 16: Mixed numbers
+INPUT: [[-1, 0, 1, 2, 3, 4, 5, 0]]
+OUTPUT: True
+
+# Test Case 17: Very long list
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]]
+OUTPUT: False
+
+# Test Case 18: Cycle at end
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 10]]
+OUTPUT: True

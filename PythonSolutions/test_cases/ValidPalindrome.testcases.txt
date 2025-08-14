@@ -1,0 +1,58 @@
+# Valid Palindrome Test Cases
+# Format: INPUT: [s], OUTPUT: expected_result
+
+# Test Case 1: Basic valid case
+INPUT: ["A man, a plan, a canal: Panama"]
+OUTPUT: True
+
+# Test Case 2: Basic invalid case
+INPUT: ["race a car"]
+OUTPUT: False
+
+# Test Case 3: Simple valid case
+INPUT: ["racecar"]
+OUTPUT: True
+
+# Test Case 4: Empty string
+INPUT: [""]
+OUTPUT: True
+
+# Test Case 5: Single character
+INPUT: ["a"]
+OUTPUT: True
+
+# Test Case 6: Numbers and letters
+INPUT: ["0P"]
+OUTPUT: False
+
+# Test Case 7: All non-alphanumeric
+INPUT: [".,"]
+OUTPUT: True
+
+# Test Case 8: Mixed case
+INPUT: ["RaceCar"]
+OUTPUT: True
+
+# Test Case 9: With spaces
+INPUT: ["race car"]
+OUTPUT: True
+
+# Test Case 10: Long palindrome
+INPUT: ["Do geese see God?"]
+OUTPUT: True
+
+# Test Case 11: Not a palindrome
+INPUT: ["hello world"]
+OUTPUT: False
+
+# Test Case 12: Single non-alphanumeric
+INPUT: ["a."]
+OUTPUT: True
+
+# Test Case 13: Multiple spaces
+INPUT: ["   "]
+OUTPUT: True
+
+# Test Case 14: Numbers only
+INPUT: ["12321"]
+OUTPUT: True

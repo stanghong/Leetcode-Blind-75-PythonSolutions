@@ -1,0 +1,50 @@
+# Three Sum Test Cases
+# Format: INPUT: [nums], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [[-1, 0, 1, 2, -1, -4]]
+OUTPUT: [[-1, -1, 2], [-1, 0, 1]]
+
+# Test Case 2: Empty array
+INPUT: [[]]
+OUTPUT: []
+
+# Test Case 3: Less than 3 elements
+INPUT: [[1, 2]]
+OUTPUT: []
+
+# Test Case 4: All zeros
+INPUT: [[0, 0, 0]]
+OUTPUT: [[0, 0, 0]]
+
+# Test Case 5: No solution
+INPUT: [[1, 2, 3, 4, 5]]
+OUTPUT: []
+
+# Test Case 6: Duplicate numbers
+INPUT: [[-1, -1, -1, 0, 1, 1, 1]]
+OUTPUT: [[-1, 0, 1]]
+
+# Test Case 7: Large numbers
+INPUT: [[1000000, -1000000, 0]]
+OUTPUT: [[-1000000, 0, 1000000]]
+
+# Test Case 8: Negative numbers only
+INPUT: [[-3, -2, -1]]
+OUTPUT: []
+
+# Test Case 9: Positive numbers only
+INPUT: [[1, 2, 3]]
+OUTPUT: []
+
+# Test Case 10: Mixed with target sum
+INPUT: [[-2, 0, 1, 1, 2]]
+OUTPUT: [[-2, 0, 2], [-2, 1, 1]]
+
+# Test Case 11: Long array
+INPUT: [[-4, -2, -1, 0, 1, 2, 3, 4, 5]]
+OUTPUT: [[-4, 0, 4], [-4, 1, 3], [-2, -1, 3], [-2, 0, 2], [-1, 0, 1]]
+
+# Test Case 12: All same number
+INPUT: [[1, 1, 1, 1, 1]]
+OUTPUT: []

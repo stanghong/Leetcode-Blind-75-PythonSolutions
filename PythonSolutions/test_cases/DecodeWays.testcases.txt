@@ -1,0 +1,66 @@
+# Decode Ways Test Cases
+# Format: INPUT: [s], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: ["12"]
+OUTPUT: 2
+
+# Test Case 2: Single digit
+INPUT: ["226"]
+OUTPUT: 3
+
+# Test Case 3: Single character
+INPUT: ["1"]
+OUTPUT: 1
+
+# Test Case 4: Two characters
+INPUT: ["10"]
+OUTPUT: 1
+
+# Test Case 5: Invalid leading zero
+INPUT: ["06"]
+OUTPUT: 0
+
+# Test Case 6: All valid
+INPUT: ["111"]
+OUTPUT: 3
+
+# Test Case 7: Mixed valid/invalid
+INPUT: ["101"]
+OUTPUT: 1
+
+# Test Case 8: Long string
+INPUT: ["12345"]
+OUTPUT: 3
+
+# Test Case 9: With zeros
+INPUT: ["100"]
+OUTPUT: 0
+
+# Test Case 10: Complex case
+INPUT: ["1212"]
+OUTPUT: 5
+
+# Test Case 11: Edge case - empty string
+INPUT: [""]
+OUTPUT: 1
+
+# Test Case 12: Large numbers
+INPUT: ["999"]
+OUTPUT: 1
+
+# Test Case 13: Alternating valid/invalid
+INPUT: ["1010"]
+OUTPUT: 1
+
+# Test Case 14: All same digits
+INPUT: ["1111"]
+OUTPUT: 5
+
+# Test Case 15: Invalid combinations
+INPUT: ["27"]
+OUTPUT: 1
+
+# Test Case 16: Very long string
+INPUT: ["123456789"]
+OUTPUT: 3

@@ -1,0 +1,62 @@
+# Subtree of Another Tree Test Cases
+# Format: INPUT: [root, subRoot], OUTPUT: expected_result
+
+# Test Case 1: Basic case - is subtree
+INPUT: [[3, 4, 5, 1, 2], [4, 1, 2]]
+OUTPUT: True
+
+# Test Case 2: Not a subtree
+INPUT: [[3, 4, 5, 1, 2, null, null, null, null, 0, null], [4, 1, 2]]
+OUTPUT: False
+
+# Test Case 3: Empty subtree
+INPUT: [[1, 2, 3], []]
+OUTPUT: True
+
+# Test Case 4: Empty main tree
+INPUT: [[], [1, 2, 3]]
+OUTPUT: False
+
+# Test Case 5: Single node - is subtree
+INPUT: [[1], [1]]
+OUTPUT: True
+
+# Test Case 6: Single node - not subtree
+INPUT: [[1], [2]]
+OUTPUT: False
+
+# Test Case 7: Complex subtree
+INPUT: [[3, 4, 5, 1, 2, null, null, null, null, 0, null], [4, 1, 2]]
+OUTPUT: False
+
+# Test Case 8: Identical trees
+INPUT: [[1, 2, 3, 4, 5], [1, 2, 3, 4, 5]]
+OUTPUT: True
+
+# Test Case 9: Subtree at root level
+INPUT: [[1, 2, 3, 4, 5, 6, 7], [2, 4, 5]]
+OUTPUT: True
+
+# Test Case 10: Subtree at leaf level
+INPUT: [[1, 2, 3, 4, 5, 6, 7], [4]]
+OUTPUT: True
+
+# Test Case 11: Large main tree
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [6, 12, 13]]
+OUTPUT: True
+
+# Test Case 12: Edge case - null nodes
+INPUT: [[1, 2, 3, null, null, 4, 5], [2, null, null, 4, 5]]
+OUTPUT: False
+
+# Test Case 13: Complex structure
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], [3, 6, 7, 12, 13, 14, 15]]
+OUTPUT: True
+
+# Test Case 14: Edge case - different null patterns
+INPUT: [[1, 2, 3, 4, null, 5, 6], [2, 4, null, 5]]
+OUTPUT: False
+
+# Test Case 15: Edge case - same values different structure
+INPUT: [[1, 2, 3, 4, 5], [1, 2, 3, 4, 5, 6]]
+OUTPUT: False

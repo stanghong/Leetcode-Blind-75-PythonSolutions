@@ -1,0 +1,62 @@
+# Binary Tree Level Order Traversal Test Cases
+# Format: INPUT: [root], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [[3, 9, 20, null, null, 15, 7]]
+OUTPUT: [[3], [9, 20], [15, 7]]
+
+# Test Case 2: Single node
+INPUT: [[1]]
+OUTPUT: [[1]]
+
+# Test Case 3: Empty tree
+INPUT: [[]]
+OUTPUT: []
+
+# Test Case 4: Two levels
+INPUT: [[1, 2, 3]]
+OUTPUT: [[1], [2, 3]]
+
+# Test Case 5: Three levels
+INPUT: [[1, 2, 3, 4, 5, 6, 7]]
+OUTPUT: [[1], [2, 3], [4, 5, 6, 7]]
+
+# Test Case 6: Left heavy tree
+INPUT: [[1, 2, null, 3, null, 4]]
+OUTPUT: [[1], [2], [3], [4]]
+
+# Test Case 7: Right heavy tree
+INPUT: [[1, null, 2, null, null, null, 3]]
+OUTPUT: [[1], [2], [3]]
+
+# Test Case 8: Complete binary tree
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]]
+OUTPUT: [[1], [2, 3], [4, 5, 6, 7], [8, 9, 10, 11, 12, 13, 14, 15]]
+
+# Test Case 9: Unbalanced tree
+INPUT: [[1, 2, null, 3, null, 4, null, 5]]
+OUTPUT: [[1], [2], [3], [4], [5]]
+
+# Test Case 10: All same values
+INPUT: [[5, 5, 5, 5, 5, 5, 5]]
+OUTPUT: [[5], [5, 5], [5, 5, 5, 5]]
+
+# Test Case 11: Large tree
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]]
+OUTPUT: [[1], [2, 3], [4, 5, 6, 7], [8, 9, 10, 11, 12, 13, 14, 15], [16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]]
+
+# Test Case 12: Edge case - single level
+INPUT: [[1, 2, 3]]
+OUTPUT: [[1], [2, 3]]
+
+# Test Case 13: Edge case - deep left path
+INPUT: [[1, 2, null, 3, null, 4, null, 5, null, 6, null, 7, null, 8, null, 9]]
+OUTPUT: [[1], [2], [3], [4], [5], [6], [7], [8], [9]]
+
+# Test Case 14: Edge case - deep right path
+INPUT: [[1, null, 2, null, null, null, 3, null, null, null, null, null, null, null, 4, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 5]]
+OUTPUT: [[1], [2], [3], [4], [5]]
+
+# Test Case 15: Edge case - zigzag
+INPUT: [[1, 2, null, 3, null, null, null, 4]]
+OUTPUT: [[1], [2], [3], [4]]

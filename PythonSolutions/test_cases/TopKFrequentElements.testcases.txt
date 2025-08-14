@@ -1,0 +1,58 @@
+# Top K Frequent Elements Test Cases
+# Format: INPUT: [nums, k], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [[1, 1, 1, 2, 2, 3], 2]
+OUTPUT: [1, 2]
+
+# Test Case 2: Single element
+INPUT: [[1], 1]
+OUTPUT: [1]
+
+# Test Case 3: All same frequency
+INPUT: [[1, 2, 3], 3]
+OUTPUT: [1, 2, 3]
+
+# Test Case 4: K equals array length
+INPUT: [[1, 1, 2, 2, 3, 3], 3]
+OUTPUT: [1, 2, 3]
+
+# Test Case 5: K equals 1
+INPUT: [[1, 1, 1, 2, 2, 3], 1]
+OUTPUT: [1]
+
+# Test Case 6: Large numbers
+INPUT: [[1000, 1000, 2000, 2000, 3000], 2]
+OUTPUT: [1000, 2000]
+
+# Test Case 7: Negative numbers
+INPUT: [[-1, -1, -2, -2, -3], 2]
+OUTPUT: [-1, -2]
+
+# Test Case 8: Mixed numbers
+INPUT: [[1, -1, 1, -1, 2, 2, 3], 2]
+OUTPUT: [1, -1]
+
+# Test Case 9: All same number
+INPUT: [[5, 5, 5, 5, 5], 1]
+OUTPUT: [5]
+
+# Test Case 10: Long array
+INPUT: [[1, 2, 3, 4, 5, 1, 2, 3, 4, 5, 1, 2, 3, 4, 5], 3]
+OUTPUT: [1, 2, 3]
+
+# Test Case 11: K larger than unique elements
+INPUT: [[1, 2, 3], 5]
+OUTPUT: [1, 2, 3]
+
+# Test Case 12: Empty array
+INPUT: [[], 1]
+OUTPUT: []
+
+# Test Case 13: Zeros included
+INPUT: [[0, 0, 1, 1, 2], 2]
+OUTPUT: [0, 1]
+
+# Test Case 14: Complex frequency distribution
+INPUT: [[1, 1, 1, 1, 2, 2, 2, 3, 3, 4], 3]
+OUTPUT: [1, 2, 3]

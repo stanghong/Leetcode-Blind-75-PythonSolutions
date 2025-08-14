@@ -1,0 +1,58 @@
+# Longest Substring Without Repeating Characters Test Cases
+# Format: INPUT: [s], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: ["abcabcbb"]
+OUTPUT: 3
+
+# Test Case 2: All same character
+INPUT: ["bbbbb"]
+OUTPUT: 1
+
+# Test Case 3: Single character
+INPUT: ["pwwkew"]
+OUTPUT: 3
+
+# Test Case 4: Empty string
+INPUT: [""]
+OUTPUT: 0
+
+# Test Case 5: Single character
+INPUT: ["a"]
+OUTPUT: 1
+
+# Test Case 6: Two characters
+INPUT: ["ab"]
+OUTPUT: 2
+
+# Test Case 7: No repeating characters
+INPUT: ["abcdef"]
+OUTPUT: 6
+
+# Test Case 8: Repeating at end
+INPUT: ["abcabc"]
+OUTPUT: 3
+
+# Test Case 9: Repeating at beginning
+INPUT: ["aabcabc"]
+OUTPUT: 4
+
+# Test Case 10: Numbers and letters
+INPUT: ["123abc123"]
+OUTPUT: 6
+
+# Test Case 11: Special characters
+INPUT: ["!@#$%^&*()"]
+OUTPUT: 11
+
+# Test Case 12: Long string
+INPUT: ["abcdefghijklmnopqrstuvwxyz"]
+OUTPUT: 26
+
+# Test Case 13: Mixed case
+INPUT: ["HelloWorld"]
+OUTPUT: 5
+
+# Test Case 14: With spaces
+INPUT: ["hello world"]
+OUTPUT: 5

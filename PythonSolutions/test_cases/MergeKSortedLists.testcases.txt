@@ -1,0 +1,62 @@
+# Merge K Sorted Lists Test Cases
+# Format: INPUT: [lists], OUTPUT: expected_result
+
+# Test Case 1: Basic case - 3 lists
+INPUT: [[[1, 4, 5], [1, 3, 4], [2, 6]]]
+OUTPUT: [1, 1, 2, 3, 4, 4, 5, 6]
+
+# Test Case 2: Empty lists
+INPUT: [[[], [], []]]
+OUTPUT: []
+
+# Test Case 3: Single list
+INPUT: [[[1, 2, 3, 4, 5]]]
+OUTPUT: [1, 2, 3, 4, 5]
+
+# Test Case 4: Two lists
+INPUT: [[[1, 3, 5], [2, 4, 6]]]
+OUTPUT: [1, 2, 3, 4, 5, 6]
+
+# Test Case 5: One empty list
+INPUT: [[[1, 2, 3], [], [4, 5, 6]]]
+OUTPUT: [1, 2, 3, 4, 5, 6]
+
+# Test Case 6: All same values
+INPUT: [[[1, 1, 1], [1, 1, 1], [1, 1, 1]]]
+OUTPUT: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+# Test Case 7: Different lengths
+INPUT: [[[1, 2], [3, 4, 5], [6]]]
+OUTPUT: [1, 2, 3, 4, 5, 6]
+
+# Test Case 8: Large k value
+INPUT: [[[1], [2], [3], [4], [5], [6], [7], [8]]]
+OUTPUT: [1, 2, 3, 4, 5, 6, 7, 8]
+
+# Test Case 9: Negative numbers
+INPUT: [[[-3, -1, 1], [-2, 0, 2], [-1, 1, 3]]]
+OUTPUT: [-3, -2, -1, -1, 0, 1, 1, 2, 3]
+
+# Test Case 10: Large numbers
+INPUT: [[[1000, 2000], [1500, 2500], [1200, 1800]]]
+OUTPUT: [1000, 1200, 1500, 1800, 2000, 2500]
+
+# Test Case 11: Complex case - 4 lists
+INPUT: [[[1, 3, 5, 7], [2, 4, 6, 8], [0, 9, 10], [11, 12, 13]]]
+OUTPUT: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+
+# Test Case 12: Edge case - single elements
+INPUT: [[[1], [2], [3], [4], [5]]]
+OUTPUT: [1, 2, 3, 4, 5]
+
+# Test Case 13: Edge case - mixed empty and non-empty
+INPUT: [[[], [1], [], [2], [], [3]]]
+OUTPUT: [1, 2, 3]
+
+# Test Case 14: Long lists
+INPUT: [[[1, 3, 5, 7, 9, 11, 13, 15], [2, 4, 6, 8, 10, 12, 14, 16]]]
+OUTPUT: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+
+# Test Case 15: Very large k
+INPUT: [[[1], [2], [3], [4], [5], [6], [7], [8], [9], [10]]]
+OUTPUT: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]

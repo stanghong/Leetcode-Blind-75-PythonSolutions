@@ -1,0 +1,66 @@
+# House Robber II Test Cases
+# Format: INPUT: [nums], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [[2, 3, 2]]
+OUTPUT: 3
+
+# Test Case 2: Single house
+INPUT: [[1]]
+OUTPUT: 1
+
+# Test Case 3: Two houses
+INPUT: [[1, 2]]
+OUTPUT: 2
+
+# Test Case 4: Three houses
+INPUT: [[1, 2, 3]]
+OUTPUT: 3
+
+# Test Case 5: Four houses
+INPUT: [[1, 2, 3, 1]]
+OUTPUT: 4
+
+# Test Case 6: All same values
+INPUT: [[2, 2, 2, 2]]
+OUTPUT: 4
+
+# Test Case 7: Alternating values
+INPUT: [[1, 0, 1, 0, 1]]
+OUTPUT: 2
+
+# Test Case 8: Large numbers
+INPUT: [[100, 1, 100, 1, 100]]
+OUTPUT: 200
+
+# Test Case 9: Edge case - empty array
+INPUT: [[]]
+OUTPUT: 0
+
+# Test Case 10: Edge case - single zero
+INPUT: [[0]]
+OUTPUT: 0
+
+# Test Case 11: Long array
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]]
+OUTPUT: 30
+
+# Test Case 12: Complex case
+INPUT: [[2, 7, 9, 3, 1]]
+OUTPUT: 11
+
+# Test Case 13: Edge case - all zeros
+INPUT: [[0, 0, 0, 0, 0]]
+OUTPUT: 0
+
+# Test Case 14: Edge case - first and last same
+INPUT: [[5, 1, 2, 3, 5]]
+OUTPUT: 8
+
+# Test Case 15: Edge case - first and last different
+INPUT: [[5, 1, 2, 3, 4]]
+OUTPUT: 9
+
+# Test Case 16: Very long array
+INPUT: [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]]
+OUTPUT: 110

@@ -1,0 +1,62 @@
+# Word Break Test Cases
+# Format: INPUT: [s, wordDict], OUTPUT: expected_result
+
+# Test Case 1: Basic case - can break
+INPUT: ["leetcode", ["leet", "code"]]
+OUTPUT: True
+
+# Test Case 2: Cannot break
+INPUT: ["applepenapple", ["apple", "pen"]]
+OUTPUT: True
+
+# Test Case 3: Single word
+INPUT: ["catsandog", ["cats", "dog", "sand", "and", "cat"]]
+OUTPUT: False
+
+# Test Case 4: Empty string
+INPUT: ["", ["a", "b", "c"]]
+OUTPUT: True
+
+# Test Case 5: Single character
+INPUT: ["a", ["a"]]
+OUTPUT: True
+
+# Test Case 6: Single character not in dict
+INPUT: ["a", ["b", "c"]]
+OUTPUT: False
+
+# Test Case 7: Multiple ways to break
+INPUT: ["catsanddog", ["cat", "cats", "and", "sand", "dog"]]
+OUTPUT: True
+
+# Test Case 8: Long string
+INPUT: ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab", ["a", "aa", "aaa", "aaaa", "aaaaa", "aaaaaa", "aaaaaaa", "aaaaaaaa", "aaaaaaaaa", "aaaaaaaaaa"]]
+OUTPUT: False
+
+# Test Case 9: Dictionary with empty string
+INPUT: ["hello", ["", "hello"]]
+OUTPUT: True
+
+# Test Case 10: Overlapping words
+INPUT: ["abcd", ["a", "abc", "b", "cd", "d"]]
+OUTPUT: True
+
+# Test Case 11: All single characters
+INPUT: ["abc", ["a", "b", "c"]]
+OUTPUT: True
+
+# Test Case 12: Complex case
+INPUT: ["pineapplepenapple", ["apple", "pen", "applepen", "pine", "pineapple"]]
+OUTPUT: True
+
+# Test Case 13: Large dictionary
+INPUT: ["leetcode", ["leet", "code", "lee", "tco", "de", "lee", "t", "co", "de"]]
+OUTPUT: True
+
+# Test Case 14: Edge case - exact match
+INPUT: ["word", ["word"]]
+OUTPUT: True
+
+# Test Case 15: Edge case - no match
+INPUT: ["word", ["words", "other"]]
+OUTPUT: False

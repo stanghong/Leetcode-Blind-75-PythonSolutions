@@ -1,0 +1,50 @@
+# Number of Islands Test Cases
+# Format: INPUT: [grid], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [[["1", "1", "1", "1", "0"], ["1", "1", "0", "1", "0"], ["1", "1", "0", "0", "0"], ["0", "0", "0", "0", "0"]]]
+OUTPUT: 1
+
+# Test Case 2: Multiple islands
+INPUT: [[["1", "1", "0", "0", "0"], ["1", "1", "0", "0", "0"], ["0", "0", "1", "0", "0"], ["0", "0", "0", "1", "1"]]]
+OUTPUT: 3
+
+# Test Case 3: Single island
+INPUT: [[["1", "1", "1"], ["1", "1", "1"], ["1", "1", "1"]]]
+OUTPUT: 1
+
+# Test Case 4: No islands
+INPUT: [[["0", "0", "0"], ["0", "0", "0"], ["0", "0", "0"]]]
+OUTPUT: 0
+
+# Test Case 5: Single cell island
+INPUT: [[["1"]]]
+OUTPUT: 1
+
+# Test Case 6: Single cell water
+INPUT: [[["0"]]]
+OUTPUT: 0
+
+# Test Case 7: Diagonal islands
+INPUT: [[["1", "0", "0"], ["0", "1", "0"], ["0", "0", "1"]]]
+OUTPUT: 3
+
+# Test Case 8: L-shaped island
+INPUT: [[["1", "1", "1"], ["1", "0", "0"], ["1", "0", "0"]]]
+OUTPUT: 1
+
+# Test Case 9: Large grid
+INPUT: [[["1", "0", "1", "0", "1"], ["0", "1", "0", "1", "0"], ["1", "0", "1", "0", "1"], ["0", "1", "0", "1", "0"]]]
+OUTPUT: 10
+
+# Test Case 10: Border islands
+INPUT: [[["1", "1", "1", "1"], ["1", "0", "0", "1"], ["1", "0", "0", "1"], ["1", "1", "1", "1"]]]
+OUTPUT: 1
+
+# Test Case 11: Snake island
+INPUT: [[["1", "0", "0"], ["1", "1", "0"], ["0", "1", "1"]]]
+OUTPUT: 1
+
+# Test Case 12: Complex pattern
+INPUT: [[["1", "1", "0", "0", "0"], ["1", "1", "0", "0", "0"], ["0", "0", "1", "0", "0"], ["0", "0", "0", "1", "1"], ["0", "0", "0", "1", "1"]]]
+OUTPUT: 3

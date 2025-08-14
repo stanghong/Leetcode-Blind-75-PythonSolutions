@@ -1,0 +1,22 @@
+# Two Sum Test Cases
+# Format: INPUT: [nums, target], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: [[2, 7, 11, 15], 9]
+OUTPUT: [0, 1]
+
+# Test Case 2: Numbers at the end
+INPUT: [[3, 2, 4], 6]
+OUTPUT: [1, 2]
+
+# Test Case 3: Same number twice
+INPUT: [[3, 3], 6]
+OUTPUT: [0, 1]
+
+# Test Case 4: Larger array
+INPUT: [[1, 5, 8, 10, 13, 17, 20, 25, 30, 35], 18]
+OUTPUT: [2, 3]
+
+# Test Case 5: Negative numbers
+INPUT: [[-1, -2, -3, -4, -5], -8]
+OUTPUT: [2, 4]

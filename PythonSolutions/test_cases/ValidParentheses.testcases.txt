@@ -1,0 +1,42 @@
+# Valid Parentheses Test Cases
+# Format: INPUT: string, OUTPUT: expected_result
+
+# Test Case 1: Simple valid case
+INPUT: ["()"]
+OUTPUT: True
+
+# Test Case 2: Valid with multiple types
+INPUT: ["()[]{}"]
+OUTPUT: True
+
+# Test Case 3: Valid nested
+INPUT: ["([{}])"]
+OUTPUT: True
+
+# Test Case 4: Invalid - mismatched
+INPUT: ["(]"]
+OUTPUT: False
+
+# Test Case 5: Invalid - unclosed
+INPUT: ["(["]
+OUTPUT: False
+
+# Test Case 6: Invalid - wrong order
+INPUT: ["([)]"]
+OUTPUT: False
+
+# Test Case 7: Empty string
+INPUT: [""]
+OUTPUT: True
+
+# Test Case 8: Single character
+INPUT: ["("]
+OUTPUT: False
+
+# Test Case 9: Complex valid case
+INPUT: ["({[]})"]
+OUTPUT: True
+
+# Test Case 10: Complex invalid case
+INPUT: ["({[}])"]
+OUTPUT: False

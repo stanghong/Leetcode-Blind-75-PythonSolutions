@@ -1,0 +1,62 @@
+# Longest Common Subsequence Test Cases
+# Format: INPUT: [text1, text2], OUTPUT: expected_result
+
+# Test Case 1: Basic case
+INPUT: ["abcde", "ace"]
+OUTPUT: 3
+
+# Test Case 2: No common subsequence
+INPUT: ["abc", "def"]
+OUTPUT: 0
+
+# Test Case 3: Identical strings
+INPUT: ["abc", "abc"]
+OUTPUT: 3
+
+# Test Case 4: Single character
+INPUT: ["a", "a"]
+OUTPUT: 1
+
+# Test Case 5: Single character - different
+INPUT: ["a", "b"]
+OUTPUT: 0
+
+# Test Case 6: Empty strings
+INPUT: ["", ""]
+OUTPUT: 0
+
+# Test Case 7: One empty string
+INPUT: ["abc", ""]
+OUTPUT: 0
+
+# Test Case 8: Long strings
+INPUT: ["abcdefghijklmnopqrstuvwxyz", "acegikmoqsuwy"]
+OUTPUT: 13
+
+# Test Case 9: Complex case
+INPUT: ["pmjghexybyrgzczy", "hafcdqbgncrcbihkd"]
+OUTPUT: 4
+
+# Test Case 10: All same characters
+INPUT: ["aaa", "aaa"]
+OUTPUT: 3
+
+# Test Case 11: Mixed case
+INPUT: ["HelloWorld", "helloWORLD"]
+OUTPUT: 5
+
+# Test Case 12: Numbers and letters
+INPUT: ["abc123", "def456"]
+OUTPUT: 0
+
+# Test Case 13: Special characters
+INPUT: ["!@#$%", "!@#$%"]
+OUTPUT: 5
+
+# Test Case 14: Edge case - single character
+INPUT: ["a", "abc"]
+OUTPUT: 1
+
+# Test Case 15: Edge case - reverse
+INPUT: ["abc", "cba"]
+OUTPUT: 1
